@@ -92,6 +92,6 @@ Este projeto é distribuído sob a licença MIT.
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **João Victor Pinheiro Rodrigues**.
+Desenvolvido por **João Victor Pinheiro Rodrigues e Sabrina Vieira**.
 
 Projeto desenvolvido para a **Biblioteca de Cordéis do Instituto Federal da Paraíba (IFPB)**.
